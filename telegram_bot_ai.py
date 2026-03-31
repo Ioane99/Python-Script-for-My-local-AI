@@ -2,7 +2,7 @@ import requests
 from telegram import Update
 from telegram.ext import ApplicationBuilder, MessageHandler, filters, ContextTypes
 
-TOKEN = "8431152831:AAHNpPThKVHplCg1K5-Gdc2p0iyV6EwcGhk"
+TOKEN = "(Cant view due to privacy reasons"
 OLLAMA_URL = "http://localhost:11434/api/generate"
 
 
